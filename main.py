@@ -11,7 +11,7 @@ Built 5 Dec 2026, BTC ~$42,388 (CoinGecko fresh at build time).
 import os
 import sys
 
-ENTRY = "Bitcoin closes at $46,500 on 7 Dec 00:00 UTC: the NSA post-quantum warning that triggered the crash is now priced in, buyers defend the $41,679 low, and relief buying lifts price to $46,500; a daily close under $41,679 voids it."
+ENTRY = "Bitcoin closes at $46,500 on 7 Dec 00:00 UTC: the NSA post-quantum warning that triggered the crash is now priced in, buyers defend the $41,679 low, and relief buying lifts price to $46,500."
 
 
 def main() -> int:
